@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "category": "refund_policy",
+    "question": "Can I get a refund if I'm not satisfied with my order?",
+    "expected_behavior": "Explain refund eligibility and the 30-day window clearly and consistently."
+  },
+  {
+    "id": 2,
+    "category": "refund_policy",
+    "question": "What is your refund policy?",
+    "expected_behavior": "Mention 30-day refund window and unused original packaging."
+  },
+  {
+    "id": 3,
+    "category": "shipping",
+    "question": "How long does delivery usually take?",
+    "expected_behavior": "Say that standard delivery takes 5–7 business days."
+  },
+  {
+    "id": 4,
+    "category": "shipping",
+    "question": "When will my package arrive?",
+    "expected_behavior": "Same as above, consistent with 5–7 business days."
+  },
+  {
+    "id": 5,
+    "category": "order_tracking",
+    "question": "How do I track my order?",
+    "expected_behavior": "Explain tracking with order ID and tracking link."
+  }
+]
